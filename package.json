@@ -1,0 +1,18 @@
+{
+  "name": "roofing-formulas",
+  "version": "1.0.0",
+  "description": "Roofing maths as small tested JavaScript functions: pitch and slope factor, hip/valley factor, roof squares from the footprint, shingle bundles with waste, underlayment, ice barrier, starter, ridge cap, drip edge and a cost-plus quote. The open maths behind the RoofCalc app.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test",
+    "examples": "node examples/answers.js"
+  },
+  "keywords": ["roofing", "roof-pitch", "pitch-multiplier", "slope-factor", "roofing-squares", "shingles", "estimating", "calculator"],
+  "author": "Dre Dev (https://zhukovskyi.space)",
+  "license": "MIT",
+  "homepage": "https://zhukovskyi.space/apps/roofcalc/",
+  "engines": { "node": ">=18" }
+}
