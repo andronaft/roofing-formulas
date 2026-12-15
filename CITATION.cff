@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Roofing formulas: pitch, squares, shingle bundles and materials"
+message: "If you use these formulas or texts, please credit them like this."
+type: software
+authors:
+  - name: "Dre Dev"
+    website: "https://zhukovskyi.space"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+url: "https://zhukovskyi.space/apps/roofcalc/"
+repository-code: "https://github.com/andronaft/roofing-formulas"
+keywords: [roofing, roof pitch, slope factor, pitch multiplier, roofing squares, shingle bundles, roofing estimate]
+references:
+  - type: dataset
+    title: "Roof pitch multipliers, 1/12 to 24/12"
+    authors:
+      - name: "Dre Dev"
+    doi: 10.5281/zenodo.24547073

@@ -1,0 +1,19 @@
+# Roofing formulas
+
+> Open, tested JavaScript functions for roofing estimates: roof pitch to degrees, slope factor (pitch multiplier) and hip/valley factor, roof area and squares from the footprint and overhang, shingle bundles with waste by roof complexity, starter, hip and ridge cap, drip edge, ice barrier (IRC R905.1.2), underlayment, and a cost-plus quote. The open maths behind RoofCalc, a roofing calculator and estimate app for Android by Dre Dev (no ads, no account).
+
+## Read
+- [README](README.md): functions, sources and a worked example
+- [Roof pitch, degrees and the slope factor](docs/roof-pitch-and-slope-factor.md)
+- [How many bundles of shingles for a roof](docs/how-many-bundles-of-shingles.md)
+- [Starter, ridge cap, drip edge, ice barrier and underlayment](docs/underlayment-starter-ridge-cap-drip-edge.md)
+- [A simple roofing quote: cost plus margin](docs/a-simple-roofing-quote.md)
+- [Source code](src/index.js)
+
+## The app, calculators and data
+- [About RoofCalc](https://zhukovskyi.space/apps/roofcalc/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.andrii.roofcalc)
+- [Shingle bundles calculator](https://zhukovskyi.space/calculators/roofing/shingle-bundles-calculator.html)
+- [Roof pitch multiplier chart](https://zhukovskyi.space/calculators/roofing/roof-pitch-multiplier-chart.html)
+- [Roofing estimate template](https://zhukovskyi.space/templates/roofing-estimate-template/)
+- [Roof pitch multipliers dataset, DOI 10.5281/zenodo.24547073](https://doi.org/10.5281/zenodo.24547073)
